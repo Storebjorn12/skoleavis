@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Argus Skoleavis - Nyheter og artikler fra skolen</title>
+    <meta name="description" content="Argus skoleavis - Les de nyeste artiklene, nyheter, sport, kultur og meninger fra skolen vår.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #fff;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #2563eb;
+        }
+
+        .hero {
+            position: relative;
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), 
+                        url('attached_assets/stock_images/high_school_students_a9f5d055.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .category-badge {
+            display: inline-block;
+            padding: 0.25rem 1rem;
+            background: #2563eb;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+
+        .articles {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .article-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .article-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .article-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .article-content {
+            padding: 1.5rem;
+        }
+
+        .article-title {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: #1a1a1a;
+        }
+
+        .article-excerpt {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .article-meta {
+            font-size: 0.875rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Argus Skoleavis</div>
+            <ul class="nav-links">
+                <li><a href="#hjem">Hjem</a></li>
+                <li><a href="#nyheter">Nyheter</a></li>
+                <li><a href="#sport">Sport</a></li>
+                <li><a href="#kultur">Kultur</a></li>
+                <li><a href="#meninger">Meninger</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="category-badge">NYHETER</span>
+            <h1>Skolens nye laboratorie åpner neste uke</h1>
+            <p>Etter lang planlegging står endelig det nye forskningslaboratoriet klart. Elevene kan se frem til moderne utstyr og spennende eksperimenter.</p>
+            <div class="article-meta">Emma Larsen • 14. oktober 2025 • 5 min</div>
+        </div>
+    </section>
+
+    <section class="articles">
+        <h2>Siste artikler</h2>
+        <div class="article-grid">
+            <article class="article-card">
+                <img src="attached_assets/stock_images/high_school_students_02de0a6f.jpg" alt="Artikkel bilde" class="article-image">
+                <div class="article-content">
+                    <span class="category-badge">SPORT</span>
+                    <h3 class="article-title">Skolelaget vant regionsmesterskapet</h3>
+                    <p class="article-excerpt">Vårt håndballag sikret seg tittelen etter en spennende finale.</p>
+                    <div class="article-meta">John Olsen • 12. oktober 2025</div>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <img src="attached_assets/stock_images/high_school_students_a9f5d055.jpg" alt="Artikkel bilde" class="article-image">
+                <div class="article-content">
+                    <span class="category-badge">KULTUR</span>
+                    <h3 class="article-title">Teaterstykket som fenget hele skolen</h3>
+                    <p class="article-excerpt">Elevenes oppsetning av "Romeo og Julie" fikk stående applaus.</p>
+                    <div class="article-meta">Sarah Hansen • 10. oktober 2025</div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <script>
+        // Du kan legge til JavaScript-funksjonalitet her om nødvendig
+        console.log('Argus Skoleavis er lastet');
+    </script>
+</body>
+</html>
